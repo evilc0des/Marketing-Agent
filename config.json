@@ -1,0 +1,41 @@
+{
+  "targetSubreddits": [
+    "forex",
+    "Daytrading",
+    "futuresTrading",
+    "FXTrading",
+    "algotrading",
+    "investing"
+  ],
+  "buyerIntentPhrases": [
+    "discipline gap",
+    "discipline",
+    "emotion",
+    "emotional",
+    "overtrading",
+    "fomo",
+    "fear of missing out",
+    "loss limit",
+    "stick to my plan",
+    "revenge trading",
+    "trading plan",
+    "risk management",
+    "market research",
+    "time constraint",
+    "too much time",
+    "no time",
+    "inconsistent",
+    "bad habits",
+    "backtesting",
+    "trading journal"
+  ],
+  "productPurpose": "Echopips is a trading and market research automation platform. Echopips helps users replace ad hoc research and emotionally driven decisions with a more disciplined, repeatable process.",
+  "productDescription": "EchoPips target users are retail forex and futures traders who do not have enough time or skill to do consistent market research, or who struggle to follow a trading plan because of emotional discipline gaps. They come to the site looking for a credible way to reduce research burden, trade with more structure, and feel more in control.",
+  "replyGuidelines": [
+    "Generate a helpful, empathetic, and professional response that directly addresses the poster's specific situation or pain points.",
+    "Do NOT sound like a sales pitch, spam, or copy-paste advertisement. The reply must read like it was written by an experienced trader offering friendly advice.",
+    "First, provide constructive advice, structure, or emotional guidance related to their issue (e.g. trading plan advice, risk tips).",
+    "Subtly mention EchoPips as a potential tool that could help them automate that specific research workflow or enforce discipline, keeping the pitch natural and low-pressure.",
+    "Keep the length concise, typically 2-4 short paragraphs, written in markdown."
+  ]
+}
